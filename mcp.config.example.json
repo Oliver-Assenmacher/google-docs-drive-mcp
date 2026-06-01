@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "google": {
+      "type": "local",
+      "command": "node",
+      "args": ["/absolute/path/to/google-docs-drive-mcp/index.js"],
+      "tools": ["*"]
+    }
+  }
+}

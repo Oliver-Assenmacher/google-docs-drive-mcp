@@ -1,0 +1,12 @@
+# Dependencies
+node_modules/
+
+# OAuth secrets — NEVER commit these.
+# By default they live outside the repo under ~/.google-mcp/
+credentials.json
+token.json
+.google-mcp/
+
+# OS / editor
+.DS_Store
+Thumbs.db

@@ -1,0 +1,37 @@
+{
+  "name": "google-docs-drive-mcp",
+  "version": "1.0.0",
+  "description": "Generalized MCP server for Google Docs + Drive: create, read, edit, comment, share and export documents.",
+  "main": "index.js",
+  "type": "commonjs",
+  "bin": {
+    "google-docs-drive-mcp": "index.js"
+  },
+  "scripts": {
+    "auth": "node auth.js",
+    "start": "node index.js"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "google",
+    "google-docs",
+    "google-drive",
+    "llm",
+    "ai-tools"
+  ],
+  "author": "Oliver-Assenmacher",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Oliver-Assenmacher/google-docs-drive-mcp.git"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "googleapis": "^144.0.0",
+    "zod": "^3.23.8"
+  }
+}
